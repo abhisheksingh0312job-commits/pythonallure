@@ -1,0 +1,3 @@
+Functional scope before each test
+I am printed from checkout page
+Functional scope after each test

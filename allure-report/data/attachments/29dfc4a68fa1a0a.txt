@@ -1,0 +1,2 @@
+session scope before each test
+I am printed from the test_check_dashboard.py file.

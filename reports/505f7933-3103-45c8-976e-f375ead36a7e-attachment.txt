@@ -1,0 +1,4 @@
+Functional scope before each test
+I am printed from checkout address
+Functional scope after each test
+session scope after each test

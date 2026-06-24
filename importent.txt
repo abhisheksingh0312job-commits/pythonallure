@@ -1,0 +1,9 @@
+How to generate the Allure report
+1. Run pytest with Allure
+pytest --alluredir=reports
+👉 This generates raw result files in reports/
+2. Generate & open report
+allure serve reports
+OR
+allure generate reports -o allure-report --clean
+allure open allure-report
